@@ -16,7 +16,7 @@ The Backrooms (Demo) is a single-use Minecraft command for the command block. It
 ### How to use:
 1. Create a **Superflat** type world in Minecraft version 26.2 or higher
 2. Obtain command block (use command `/give <nickname> minecraft:command_block` ) and place it on a clear surface (at least 5 blocks of free space in each direction)
-3. Copy the command from the file and paste it into command block
+3. Copy the command from [the file](TheBackroomsDemoCommand_v1.0.0.txt) and paste it into command block
 4. Choose *always active* and leave command block interface
 5. Done!
 
